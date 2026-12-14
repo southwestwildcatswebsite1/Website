@@ -99,7 +99,7 @@
       '<div><h3>Follow</h3><ul><li>' + ext(L.youtube, "YouTube: live home games") + "</li><li>" +
       ext(L.instagram, "Instagram @swwildcats") + "</li><li>" + ext(L.officialSchedule, "Official schedule and scores") + "</li></ul></div>" +
       '<div><h3>Contact</h3><ul><li><a href="#recruiting">Players and scouts</a></li><li><a href="#sponsors">Become a sponsor</a></li>' +
-      "<li>" + (t.contactEmail ? '<a href="mailto:' + esc(t.contactEmail) + '">' + esc(t.contactEmail) + "</a>" : '<span class="muted">Team email to come</span>' + checkBadge("Add the team email address in data/team.json")) + "</li></ul></div>" +
+      "<li>" + (t.contactEmail ? '<a href="mailto:' + esc(t.contactEmail) + '">' + esc(t.contactEmail) + "</a>" : '<span class="muted">Team email to come</span>' + checkBadge("Add the team email address in data/team.json")) + "</li>" + (t.contactPhone ? "<li>" + telLink(t.contactPhone) + "</li>" : "") + "</ul></div>" +
       "</div></footer>";
   }
 
@@ -172,7 +172,7 @@
       '<p class="muted">See where former Wildcats play now, including three 2026-27 PWHL camp invites.</p><div class="btn-row"><a class="btn" href="#alumni">See our alumni</a></div></div>' +
       '<div class="panel"><span class="eyebrow">Play for the Wildcats</span><h3>Players, parents and scouts</h3>' +
       '<p class="muted">Ask about tryouts, request player profiles or game times.</p><div class="btn-row"><a class="btn" href="#recruiting">Get in touch</a></div>' +
-      (D.team.contactEmail ? '<p class="muted" style="margin-top:.75rem">Or email <a href="mailto:' + esc(D.team.contactEmail) + '">' + esc(D.team.contactEmail) + "</a></p>" : "") + "</div>" +
+      (D.team.contactEmail ? '<p class="muted" style="margin-top:.75rem">Or email <a href="mailto:' + esc(D.team.contactEmail) + '">' + esc(D.team.contactEmail) + "</a>" + (D.team.contactPhone ? " or call " + telLink(D.team.contactPhone) : "") + "</p>" : "") + "</div>" +
       "</div></div></section>" +
 
       recentGameSection() +
@@ -365,7 +365,7 @@
     }).join("") + "</div>";
     if (c.quote) h += '<blockquote class="coach-quote"><p>“' + esc(c.quote) + '”</p><cite>' + esc(c.name) + "</cite></blockquote>";
     if (c.email) h += '<div class="btn-row"><a class="btn" href="mailto:' + esc(c.email) + '">Email Coach ' + esc(c.name.split(" ").slice(-1)[0]) + "</a></div>" +
-      '<p class="muted">' + esc(c.email) + "</p>";
+      '<p class="muted">' + esc(c.email) + (c.phone ? " · " + telLink(c.phone) : "") + "</p>";
     return h;
   }
 
@@ -459,7 +459,7 @@
     if (url) return '<div class="panel"><p>Fill in our short form and a staff member will reply.</p><div class="btn-row"><a class="btn" href="' + esc(url) + '" target="_blank" rel="noopener">Open the form</a></div></div>';
     return '<form class="form" id="' + kind + '-form" novalidate>' + fieldsHtml + formMsg(kind) +
       '<div class="full"><button class="btn" type="submit">Send</button></div></form>' +
-      (D.team.contactEmail ? '<p class="muted" style="margin-top:1rem">Prefer to email? Write to <a href="mailto:' + esc(D.team.contactEmail) + '">' + esc(D.team.contactEmail) + "</a>.</p>" : "");
+      (D.team.contactEmail ? '<p class="muted" style="margin-top:1rem">Prefer to email? Write to <a href="mailto:' + esc(D.team.contactEmail) + '">' + esc(D.team.contactEmail) + "</a>" + (D.team.contactName ? " (" + esc(D.team.contactName) + ")" : "") + (D.team.contactPhone ? " or call " + telLink(D.team.contactPhone) : "") + ".</p>" : "");
   }
   function field(id, label, type, extra, full) {
     var input = type === "textarea" ? '<textarea id="' + id + '" name="' + id + '" rows="5">' + (extra || "") + "</textarea>"
@@ -467,6 +467,8 @@
       : '<input id="' + id + '" name="' + id + '" type="' + type + '">';
     return '<div class="field' + (full ? " full" : "") + '"><label for="' + id + '">' + esc(label) + "</label>" + input + "</div>";
   }
+
+  function telLink(n) { return n ? '<a href="tel:' + esc(n.replace(/[^0-9+]/g, "")) + '">' + esc(n) + "</a>" : ""; }
 
   function headCoachName() {
     var hc = D.coaches.find(function (c) { return /head coach/i.test(c.role); });
