@@ -27,20 +27,6 @@
       }
     ],
     "role_statement": "To give every athlete, staff member and parent clarity, support and accountability.",
-    "pillars": [
-      {
-        "title": "Clarity",
-        "text": "Everyone knows the plan, her role and the standard. Honest, timely communication."
-      },
-      {
-        "title": "Support",
-        "text": "Coaching, tools and time to grow. Mistakes are information, not failure. Resources with respect to development on and off the ice."
-      },
-      {
-        "title": "Accountability",
-        "text": "We do what we say we will do on and off the ice. Staff included. It starts with me."
-      }
-    ],
     "experience": [
       {
         "title": "Team Canada Women's Para Hockey",
@@ -73,74 +59,6 @@
           "U18 girls goaltending coach, Lakeshore Lightning / Windsor Wildcats",
           "Jr. C goalie coach (Essex 73's, Wallaceburg Lakers)"
         ]
-      }
-    ],
-    "howICoach": [
-      {
-        "title": "Culture first.",
-        "text": "We will build standards and accountability on who we are and how we want to hold ourselves."
-      },
-      {
-        "title": "Practice looks like the game.",
-        "text": "Small area games and game-like reps: more touches, more decisions, more compete."
-      },
-      {
-        "title": "Complete players.",
-        "text": "Defenders who attack, forwards who defend. Players that are adaptable and read and react."
-      },
-      {
-        "title": "Brave with the puck.",
-        "text": "Full effort and the right decision matter more than a perfect result. No fear of failure. Attempt the winning play."
-      },
-      {
-        "title": "Mindset is trainable.",
-        "text": "Focus routines, imagery and a reset after a bad shift, trained every week."
-      }
-    ],
-    "playingIdentity": [
-      {
-        "title": "Structure",
-        "text": "in the defensive zone. Everyone has a role and responsibility but everyone knows everyone else's roles and responsibilities and fills gaps."
-      },
-      {
-        "title": "Speed",
-        "text": "through the neutral zone. Zero time. Quick transitions."
-      },
-      {
-        "title": "Skill",
-        "text": "in the offensive zone. Creative and controlled chaos."
-      },
-      {
-        "title": "Attack",
-        "text": "We apply relentless pressure in all zones. We force decisions and make them make mistakes.",
-        "dark": true
-      },
-      {
-        "title": "Protect",
-        "text": "We own the middle of the ice and protect it.",
-        "dark": true
-      },
-      {
-        "title": "Support",
-        "text": "We are within 10-15 feet and trust our teammates to do their job.",
-        "dark": true
-      }
-    ],
-    "expectations": [
-      {
-        "who": "Players",
-        "expect": "A clear role, honest feedback and regular one-on-one check-ins.",
-        "fromYou": "Quality effort (every rep/shift with intent and purpose). Trust the process (the practice plans, game strategy, mental preparation etc)."
-      },
-      {
-        "who": "Staff",
-        "expect": "Defined ownership of your area and the trust to lead it.",
-        "fromYou": "Collaboration. Feedback and open communication."
-      },
-      {
-        "who": "Parents",
-        "expect": "Clear expectations and timely, transparent communication as needed.",
-        "fromYou": "Player and staff support."
       }
     ],
     "quote": "My goal is for every player to leave this team a better hockey player, a better teammate, a better person and more confident than when she arrived, and to love the game even more.",
