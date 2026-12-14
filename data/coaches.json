@@ -1,42 +1,155 @@
 [
   {
-    "id": "kayla-raniwsky",
-    "name": "Kayla Raniwsky",
+    "id": "tim-whitson",
+    "name": "Tim Whitson",
     "role": "Head Coach",
-    "photo": "",
-    "hometown": "Windsor, ON",
-    "wildcatsAlum": true,
-    "playingHistory": [
-      "Southwest Wildcats, 2008-09 to 2010-11. Led the team with 26 goals and 42 points in 36 games in 2010-11.",
-      "Niagara University (NCAA Division I), 2011-12. CHA All-Rookie Team.",
-      "St. Lawrence University (NCAA Division I), 2012-13 to 2014-15."
+    "photo": "photos/coaches/tim-whitson.jpg",
+    "hometown": "",
+    "credentials": "P.Eng., MPM",
+    "wildcatsAlum": false,
+    "tagline": "Team Canada Women's Para Hockey Staff · 20+ Years Coaching",
+    "highlights": [
+      {
+        "value": "4x",
+        "label": "World silver medals"
+      },
+      {
+        "value": "2018",
+        "label": "Team Canada staff since"
+      },
+      {
+        "value": "20+",
+        "label": "Years coaching"
+      },
+      {
+        "value": "HL → Jr",
+        "label": "Coaching experience"
+      }
     ],
+    "role_statement": "To give every athlete, staff member and parent clarity, support and accountability.",
+    "pillars": [
+      {
+        "title": "Clarity",
+        "text": "Everyone knows the plan, her role and the standard. Honest, timely communication."
+      },
+      {
+        "title": "Support",
+        "text": "Coaching, tools and time to grow. Mistakes are information, not failure. Resources with respect to development on and off the ice."
+      },
+      {
+        "title": "Accountability",
+        "text": "We do what we say we will do on and off the ice. Staff included. It starts with me."
+      }
+    ],
+    "experience": [
+      {
+        "title": "Team Canada Women's Para Hockey",
+        "sub": "Asst. Coach (Defence), Goalie and Mental Performance Coach, 2018 to present",
+        "items": [
+          "Silver: 2026 World Para Ice Hockey Championships (Australia)",
+          "Silver: 2025 World Para Ice Hockey Championships (Slovakia)",
+          "Silver: 2024 World Challenge (Norway)",
+          "Silver: 2023 World Challenge (USA)"
+        ]
+      },
+      {
+        "title": "Hockey Canada Skills Hub Instructor",
+        "items": [
+          "Private goalie coach to Team Canada Men's Para Hockey starting goaltender, 2026 Paralympic silver (Milano-Cortina)"
+        ]
+      },
+      {
+        "title": "Hockey Canada / Team Ontario",
+        "items": [
+          "OHF/POE U15 AAA Head Coach (2022, 2023); Goaltending Lead (2025, 2026)",
+          "Ontario Summer Games 2026: goalie coach and evaluator"
+        ]
+      },
+      {
+        "title": "Head Coaching and Female Development",
+        "items": [
+          "LaSalle Sabres U18 AA and U21 AA Head Coach (2019 to 2023)",
+          "U14-U18 AAA Goalie and Assistant coach (2016-2020)",
+          "U18 girls goaltending coach, Lakeshore Lightning / Windsor Wildcats",
+          "Jr. C goalie coach (Essex 73's, Wallaceburg Lakers)"
+        ]
+      }
+    ],
+    "howICoach": [
+      {
+        "title": "Culture first.",
+        "text": "We will build standards and accountability on who we are and how we want to hold ourselves."
+      },
+      {
+        "title": "Practice looks like the game.",
+        "text": "Small area games and game-like reps: more touches, more decisions, more compete."
+      },
+      {
+        "title": "Complete players.",
+        "text": "Defenders who attack, forwards who defend. Players that are adaptable and read and react."
+      },
+      {
+        "title": "Brave with the puck.",
+        "text": "Full effort and the right decision matter more than a perfect result. No fear of failure. Attempt the winning play."
+      },
+      {
+        "title": "Mindset is trainable.",
+        "text": "Focus routines, imagery and a reset after a bad shift, trained every week."
+      }
+    ],
+    "playingIdentity": [
+      {
+        "title": "Structure",
+        "text": "in the defensive zone. Everyone has a role and responsibility but everyone knows everyone else's roles and responsibilities and fills gaps."
+      },
+      {
+        "title": "Speed",
+        "text": "through the neutral zone. Zero time. Quick transitions."
+      },
+      {
+        "title": "Skill",
+        "text": "in the offensive zone. Creative and controlled chaos."
+      },
+      {
+        "title": "Attack",
+        "text": "We apply relentless pressure in all zones. We force decisions and make them make mistakes.",
+        "dark": true
+      },
+      {
+        "title": "Protect",
+        "text": "We own the middle of the ice and protect it.",
+        "dark": true
+      },
+      {
+        "title": "Support",
+        "text": "We are within 10-15 feet and trust our teammates to do their job.",
+        "dark": true
+      }
+    ],
+    "expectations": [
+      {
+        "who": "Players",
+        "expect": "A clear role, honest feedback and regular one-on-one check-ins.",
+        "fromYou": "Quality effort (every rep/shift with intent and purpose). Trust the process (the practice plans, game strategy, mental preparation etc)."
+      },
+      {
+        "who": "Staff",
+        "expect": "Defined ownership of your area and the trust to lead it.",
+        "fromYou": "Collaboration. Feedback and open communication."
+      },
+      {
+        "who": "Parents",
+        "expect": "Clear expectations and timely, transparent communication as needed.",
+        "fromYou": "Player and staff support."
+      }
+    ],
+    "quote": "My goal is for every player to leave this team a better hockey player, a better teammate, a better person and more confident than when she arrived, and to love the game even more.",
+    "email": "timothywhitson@gmail.com",
+    "playingHistory": [],
     "bio": "",
-    "sources": [
-      "https://www.eliteprospects.com/player/456603/kayla-raniwsky",
-      "https://saintsathletics.com/sports/womens-ice-hockey/roster/kayla-raniwsky/1580"
-    ],
-    "tagline": "Wildcats alum · NCAA Division I",
-    "photoOnHold": "photos/coaches/kayla-raniwsky.jpg"
-  },
-  {
-    "id": "jess-hitchcock",
-    "name": "Jess Hitchcock",
-    "role": "Assistant Coach",
-    "photo": "",
-    "hometown": "LaSalle, ON",
-    "wildcatsAlum": true,
-    "playingHistory": [
-      "Windsor Wildcats, 2006-07 and 2007-08.",
-      "Southwest Wildcats, 2008-09 and 2009-10, team captain.",
-      "Niagara University (NCAA Division I), 2010-11 and 2011-12."
-    ],
-    "bio": "",
-    "sources": [
-      "https://purpleeagles.com/sports/womens-ice-hockey/roster/jessica-hitchcock/134",
-      "https://www.eliteprospects.com/player/456594/jessica-hitchcock"
-    ],
-    "tagline": "Wildcats alum · NCAA Division I"
+    "sources": [],
+    "sourceNote": "From Coach Whitson's own coaching profile.",
+    "phone": "(226) 260-5137"
   },
   {
     "id": "kiera-ruddy",
@@ -102,7 +215,9 @@
     "sources": [
       "https://majorleaguegoaltending.com/our-coaches/"
     ],
-    "sourceLabels": ["More about Major League Goaltending"],
+    "sourceLabels": [
+      "More about Major League Goaltending"
+    ],
     "tagline": "Director, Major League Goaltending"
   }
 ]
