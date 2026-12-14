@@ -390,3 +390,28 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .earlier-games{margin-top:16px}.earlier-games summary{cursor:pointer;font-weight:700;padding:10px 0}.earlier-games .games{margin-top:8px}
 .gallery-grid figure.labeled{position:relative;margin:0}.gallery-grid figure.labeled.wide{grid-column:1/-1}.gallery-grid figure.labeled.wide img{aspect-ratio:auto;height:auto;display:block}.gallery-grid figure.labeled figcaption{position:absolute;left:0;bottom:0;background:rgba(0,0,0,.72);color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:clamp(1rem,3.5vw,1.6rem);padding:.4em .8em;border-top-right-radius:6px;border-left:5px solid #A52C33}
 .media-credit{font-size:.875rem;opacity:.8;margin:0}
+
+/* Full coaching profile (head coach page) */
+.coach-cred { margin: 0; color: var(--red); font-weight: 700; font-family: var(--font-display); letter-spacing: .05em; }
+.coach-stats { background: var(--black); }
+.coach-stats .stat b { color: var(--red); font-size: 2rem; }
+.coach-role { background: var(--red); color: #fff; padding: 1.1rem 1.3rem; }
+.coach-role .eyebrow { color: #fff; opacity: .8; }
+.coach-role p { margin: .3rem 0 0; font-size: 1.15rem; font-weight: 700; }
+.coach-pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: .75rem; }
+.pillar { border: 1px solid var(--line); border-top: 4px solid var(--black); padding: 1rem; background: #f6f5f5; }
+.pillar h4, .exp-group h4, .expect h4 { margin: 0 0 .35rem; font-family: var(--font-display); text-transform: uppercase; letter-spacing: .06em; }
+.pillar p, .expect p { margin: .25rem 0; }
+.exp-group { margin-bottom: .9rem; }
+.exp-sub { margin: 0 0 .4rem; font-style: italic; font-size: .9rem; }
+.identity { display: flex; flex-direction: column; gap: .4rem; }
+.id-row { display: grid; grid-template-columns: 9rem minmax(0, 1fr); background: #f1efef; }
+.id-row b { background: var(--red); color: #fff; font-family: var(--font-display); text-transform: uppercase; letter-spacing: .08em; padding: .7rem .8rem; display: flex; align-items: center; justify-content: center; text-align: center; }
+.id-row.dark b { background: var(--black); color: var(--red); }
+.id-row span { padding: .7rem .9rem; }
+.expect { border-left: 4px solid var(--red); background: #f6f5f5; padding: .9rem 1.1rem; margin-bottom: .7rem; }
+.expect h4 { color: var(--red); }
+.coach-quote { margin: 0; background: var(--black); color: #fff; padding: 1.4rem 1.5rem; }
+.coach-quote p { margin: 0; font-style: italic; font-size: 1.1rem; }
+.coach-quote cite { display: block; margin-top: .6rem; color: var(--red); font-style: normal; font-family: var(--font-display); text-transform: uppercase; letter-spacing: .1em; }
+@media (max-width: 560px) { .id-row { grid-template-columns: 6.5rem minmax(0, 1fr); } }

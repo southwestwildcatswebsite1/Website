@@ -177,3 +177,13 @@ In data/team.json, under "recentGame", set:
 - "date", "caption": shown above and beside the clip
 - "link": the full game link (add ?t=202 to start at the clip)
 The embedded clip shows blank in the Claude preview but plays on the live site. Check it after launch.
+
+## Full coaching profile (head coach page)
+
+A coach in `data/coaches.json` can have a full profile like the head coach's. Add any of these optional fields and the coach's page shows them; leave them out and the page shows the short version (Athletic background + Coaching philosophy):
+
+- `credentials` (e.g. "P.Eng., MPM"), `highlights` (the four big numbers), `role_statement`, `pillars`
+- `experience` (groups with a title, optional `sub` line and `items`), `howICoach`, `playingIdentity` (`"dark": true` for the black rows), `expectations` (Players / Staff / Parents)
+- `quote` and `email` (adds an "Email Coach ..." button)
+
+Photo: put it in `photos/coaches/<id>.jpg` and set `"photo"` to that path. Until then the card shows "Photo coming soon".

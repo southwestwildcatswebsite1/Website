@@ -181,7 +181,7 @@
 
 
       '<section class="section"><div class="wrap two-col"><div class="stack"><span class="eyebrow">Our coaches</span><h2>Experience behind the bench</h2></div>' +
-      '<div class="stack"><p>Our staff brings NCAA Division I hockey, professional hockey, university athletics and specialist goalie coaching.</p>' +
+      '<div class="stack"><p>Our staff brings Team Canada experience, professional hockey, university athletics and specialist goalie coaching.</p>' +
       staffList.map(function (c) { return "<p><strong>" + esc(c.role) + " " + esc(c.name) + ".</strong> " + esc(c.tagline || "") + "</p>"; }).join("") +
       '<div class="btn-row"><a class="btn outline" href="#coaches">Meet the staff</a></div></div></div></section>' +
 
@@ -346,13 +346,37 @@
       (staff ? '<div class="staff-row">' + staff + "</div>" : "") + "</div></section>";
   }
 
+  /* Extra sections for a full coaching profile (used when coaches.json has "experience") */
+  function coachExtras(c) {
+    var h = "";
+    if (c.highlights) h += '<div class="stats coach-stats">' + c.highlights.map(function (x) { return '<div class="stat"><b>' + esc(x.value) + "</b><span>" + esc(x.label) + "</span></div>"; }).join("") + "</div>";
+    if (c.role_statement) h += '<div class="coach-role"><span class="eyebrow">My role</span><p>' + esc(c.role_statement) + "</p></div>";
+    if (c.pillars) h += '<div class="coach-pillars">' + c.pillars.map(function (x) { return '<div class="pillar"><h4>' + esc(x.title) + "</h4><p>" + esc(x.text) + "</p></div>"; }).join("") + "</div>";
+    if (c.experience) h += '<div class="stack"><h3>High-performance experience</h3>' + c.experience.map(function (g) {
+      return '<div class="exp-group"><h4>' + esc(g.title) + "</h4>" + (g.sub ? '<p class="muted exp-sub">' + esc(g.sub) + "</p>" : "") +
+        '<ul class="history">' + g.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul></div>";
+    }).join("") + "</div>";
+    if (c.howICoach) h += '<div class="stack"><h3>How I coach</h3><ul class="history">' + c.howICoach.map(function (x) { return "<li><strong>" + esc(x.title) + "</strong> " + esc(x.text) + "</li>"; }).join("") + "</ul></div>";
+    if (c.playingIdentity) h += '<div class="stack"><h3>Playing identity</h3><div class="identity">' + c.playingIdentity.map(function (x) {
+      return '<div class="id-row' + (x.dark ? " dark" : "") + '"><b>' + esc(x.title) + "</b><span>" + esc(x.text) + "</span></div>";
+    }).join("") + "</div></div>";
+    if (c.expectations) h += '<div class="stack"><h3>Expectations</h3>' + c.expectations.map(function (x) {
+      return '<div class="expect"><h4>' + esc(x.who) + "</h4><p><strong>What you can expect:</strong> " + esc(x.expect) + "</p><p><strong>What I expect from you:</strong> " + esc(x.fromYou) + "</p></div>";
+    }).join("") + "</div>";
+    if (c.quote) h += '<blockquote class="coach-quote"><p>“' + esc(c.quote) + '”</p><cite>' + esc(c.name) + "</cite></blockquote>";
+    if (c.email) h += '<div class="btn-row"><a class="btn" href="mailto:' + esc(c.email) + '">Email Coach ' + esc(c.name.split(" ").slice(-1)[0]) + "</a></div>" +
+      '<p class="muted">' + esc(c.email) + "</p>";
+    return h;
+  }
+
   function pageCoach(c) {
     return '<section class="section"><div class="wrap"><a class="back" href="#coaches">&larr; Back to coaches</a>' +
       '<div class="profile' + (c.noPhoto ? " no-photo" : "") + '">' + (c.noPhoto ? "" : photoBox(c.photo, c.name, "photo")) +
       '<div class="stack-lg"><div class="stack"><span class="eyebrow">' + esc(c.role) + "</span><h1>" + esc(c.name) + "</h1>" +
+      (c.credentials ? '<p class="coach-cred">' + esc(c.credentials) + "</p>" : "") +
       ([c.hometown, c.tagline].filter(Boolean).length ? '<p class="muted">' + esc([c.hometown, c.tagline].filter(Boolean).join(" · ")) + "</p>" : "") + "</div>" +
-      '<div class="stack"><h3>Athletic background</h3>' + (c.playingHistory.length ? '<ul class="history">' + c.playingHistory.map(function (h) { return "<li>" + esc(h) + "</li>"; }).join("") + "</ul>" : '<p class="' + (preview() ? 'empty-line">To come.' : 'muted">Coming soon.') + '</p>') + "</div>" +
-      '<div class="stack"><h3>Coaching philosophy</h3>' + (c.bio ? "<p>" + esc(c.bio) + "</p>" : (preview() ? '<p class="empty-line">A short bio and coaching philosophy, 2 to 3 sentences, goes here.</p>' : '<p class="muted">Coming soon.</p>')) + "</div>" +
+      (c.experience ? coachExtras(c) : '<div class="stack"><h3>Athletic background</h3>' + (c.playingHistory.length ? '<ul class="history">' + c.playingHistory.map(function (h) { return "<li>" + esc(h) + "</li>"; }).join("") + "</ul>" : '<p class="' + (preview() ? 'empty-line">To come.' : 'muted">Coming soon.') + '</p>') + "</div>" +
+      '<div class="stack"><h3>Coaching philosophy</h3>' + (c.bio ? "<p>" + esc(c.bio) + "</p>" : (preview() ? '<p class="empty-line">A short bio and coaching philosophy, 2 to 3 sentences, goes here.</p>' : '<p class="muted">Coming soon.</p>')) + "</div>") +
       (c.sources.length ? (c.sourceLabels ? '<div class="btn-row">' + c.sources.map(function (s, i) { return '<a class="btn" href="' + esc(s) + '" target="_blank" rel="noopener">' + esc(c.sourceLabels[i] || "Learn more") + " \u2192</a>"; }).join("") + "</div>" : '<p class="muted" style="font-size:.875rem">Sources: ' + c.sources.map(function (s, i) { return ext(s, "link " + (i + 1)); }).join(", ") + "</p>") : "") +
       "</div></div></div></section>";
   }
